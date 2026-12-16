@@ -13,6 +13,7 @@ const kwitansiRoutes = require('./routes/kwitansi');
 const searchRoutes = require('./routes/search');
 const nominatifPerbaikanRoutes = require('./routes/nominatifPerbaikan');
 const lpdRoutes = require('./routes/lpd');
+const lpdPerbaikanRoutes = require('./routes/lpdPerbaikan');
 const laporanRoutes = require('./routes/laporan');
 const notifikasiRoutes = require('./routes/notifikasi');
 const paguRoutes = require('./routes/pagu');
@@ -114,6 +115,7 @@ app.use('/api/kwitansi', kwitansiRoutes);  // TAMBAHKAN INI (jika belum ada)
 app.use('/api/search', searchRoutes);
 app.use('/api/nominatif-perbaikan', nominatifPerbaikanRoutes);
 app.use('/api/lpd', lpdRoutes);  // TAMBAHKAN INI
+app.use('/api/lpd-perbaikan', lpdPerbaikanRoutes);
 app.use('/api/laporan', laporanRoutes);
 app.use('/api/notifikasi', notifikasiRoutes);
 app.use('/api/pagu', paguRoutes);
@@ -133,6 +135,7 @@ app.get('/api/health', (req, res) => {
             '/api/search',
             '/api/nominatif-perbaikan',
             '/api/lpd',
+            '/api/lpd-perbaikan',
             '/api/health'
         ]
     });

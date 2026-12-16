@@ -180,6 +180,7 @@ const nominatifPerbaikanRoutes = require('./routes/nominatifPerbaikan');
 const keycloakRoutes = require('./routes/keycloak');
 const profileRoutes = require('./routes/profile');
 const lpdRoutes = require('./routes/lpd');  // TAMBAHKAN INI
+const lpdPerbaikanRoutes = require('./routes/lpdPerbaikan');
 const laporanRoutes = require('./routes/laporan');  // TAMBAHKAN INI
 const notifikasiRoutes = require('./routes/notifikasi');  // TAMBAHKAN INI
 const paguRoutes = require('./routes/pagu');
@@ -195,6 +196,7 @@ app.use('/api/nominatif-perbaikan', nominatifPerbaikanRoutes);
 app.use('/api/keycloak', keycloakRoutes);
 app.use('/api/profile', profileRoutes);
 app.use('/api/lpd', lpdRoutes);  // TAMBAHKAN INI
+app.use('/api/lpd-perbaikan', lpdPerbaikanRoutes);
 app.use('/api/laporan', laporanRoutes);  // TAMBAHKAN INI
 app.use('/api/notifikasi', notifikasiRoutes);  // TAMBAHKAN INI
 app.use('/api/pagu', paguRoutes);
@@ -546,6 +548,7 @@ app.listen(PORT, () => {
        /api/kegiatan
        /api/kwitansi
        /api/lpd
+       /api/lpd-perbaikan
        /api/search
        /api/nominatif-perbaikan
        /api/keycloak

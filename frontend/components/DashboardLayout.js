@@ -4,7 +4,7 @@ import { useRouter } from 'next/router';
 import { useState, useEffect } from 'react';
 import { 
   FaHome, FaCog, FaSignOutAlt, FaBell, FaClipboardList,
-  FaTimesCircle, FaReceipt, FaFileAlt, FaChartBar, FaBook, FaSignature, FaEdit
+  FaTimesCircle, FaReceipt, FaFileAlt, FaChartBar, FaBook, FaSignature, FaEdit, FaCamera
 } from 'react-icons/fa';
 import { useSession, signOut, getSession } from 'next-auth/react';
 import { useNotifications } from '../hooks/useNotifications';
@@ -250,6 +250,14 @@ export default function DashboardLayout({ children }) {
             description: 'Perbaiki data nominatif berdasarkan nama atau no. surat tugas',
             badge: 'Admin',
             badgeColor: 'bg-red-500'
+          },
+          {
+            href: '/perbaikan-lpd',
+            label: 'Perbaikan LPD',
+            icon: <FaCamera />,
+            description: 'Kelola foto dokumentasi LPD berdasarkan no. surat tugas',
+            badge: 'Admin',
+            badgeColor: 'bg-red-500'
           }
         ] : [])
       ]
@@ -460,6 +468,7 @@ export default function DashboardLayout({ children }) {
                  router.pathname === '/kegiatan' ? 'Nominatif Kegiatan' :
                  router.pathname === '/lpd' ? 'Laporan Perjalanan Dinas (LPD)' :
                  router.pathname === '/search' ? 'Batalkan Nominatif' :
+                 router.pathname === '/perbaikan-lpd' ? 'Perbaikan LPD' :
                  router.pathname === '/laporan' ? 'Rekap Perjalanan Dinas Pegawai' :
                  router.pathname.startsWith('/lpd/') ? 'Laporan Perjalanan Dinas (LPD)' :
                  router.pathname === '/pagu' ? 'Pagu & Realisasi' :
